@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Testing and coverage
+coverage/
+
+# SonarCloud
+.scannerwork/
+
+# Logs
+*.log
+
+# Temporary files
+.tmp/
+.cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local editor configuration
+.idea/
+.vscode/
+
