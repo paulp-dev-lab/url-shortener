@@ -12,8 +12,8 @@ security, and explicit architectural boundaries.
 
 ## Technology Stack
 
-- Backend: Node.js 26, TypeScript, Zod.
-- Database: PostgreSQL.
+- Backend: Node.js 26, TypeScript, Express, Zod.
+- Database: PostgreSQL, Drizzle ORM.
 - Frontend: React, Vite, TypeScript, React Router, Tailwind CSS.
 - Testing: Vitest.
 - Quality: ESLint, Prettier, SonarCloud.
@@ -23,8 +23,6 @@ security, and explicit architectural boundaries.
 - Deployment architecture: linux/arm64.
 
 Pending decisions:
-- HTTP framework: Fastify or Express.
-- ORM: Prisma or Drizzle.
 - Short code generation strategy.
 
 Do not resolve pending decisions without human approval.
